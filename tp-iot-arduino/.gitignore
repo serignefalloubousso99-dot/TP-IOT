@@ -1,0 +1,9 @@
+# Dépendances
+node_modules/
+
+# Secrets / configuration locale (NE JAMAIS publier !)
+.env
+
+# Logs
+npm-debug.log*
+*.log
